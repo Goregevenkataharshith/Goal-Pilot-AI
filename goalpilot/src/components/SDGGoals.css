@@ -1,0 +1,94 @@
+/* UN SDG Goals Section Styling */
+
+.sdg-section {
+  padding: 60px 32px;
+  background: var(--bg-page, #F8F8FD);
+  border-top: 1px solid var(--border-light, #E5E7F0);
+}
+
+.sdg-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.sdg-header {
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.sdg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+}
+
+.sdg-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: var(--radius-lg, 18px);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
+  transition: all 0.25s ease;
+}
+
+.sdg-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(157, 67, 0, 0.08);
+}
+
+.sdg-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sdg-badge {
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.sdg-icon-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.sdg-red { background: #FEF2F2; color: #DC2626; border: 1px solid #FCA5A5; }
+.sdg-burgundy { background: #FFF7ED; color: #EA580C; border: 1px solid #FFEDD5; }
+.sdg-pink { background: #ECFDF5; color: #059669; border: 1px solid #A7F3D0; }
+
+.sdg-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+  margin-bottom: 8px;
+}
+
+.sdg-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted, #6B7280);
+  line-height: 1.5;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.sdg-impact-pill {
+  font-size: 0.8rem;
+  color: #9D4300;
+  background: #FFF7ED;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #FFEDD5;
+}

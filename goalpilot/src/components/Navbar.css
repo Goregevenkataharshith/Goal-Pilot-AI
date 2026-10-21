@@ -1,0 +1,80 @@
+/* Landing Page Navbar Styling */
+
+.gp-landing-navbar {
+  width: 100%;
+  background: var(--bg-page, #F8F8FD);
+  border-bottom: 1px solid var(--border-light, #E5E7F0);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.gp-nav-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gp-landing-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.gp-logo-spark {
+  color: var(--primary, #9D4300);
+  font-size: 24px;
+}
+
+.gp-logo-text {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--primary, #9D4300);
+}
+
+.gp-logo-ai {
+  color: var(--orange-accent, #F97316);
+}
+
+.gp-landing-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.gp-nav-link {
+  text-decoration: none;
+  color: var(--text-main, #141B2B);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+
+.gp-nav-link:hover {
+  color: var(--primary, #9D4300);
+}
+
+.gp-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.gp-search-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-main, #141B2B);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+}
+
+.gp-get-started-btn {
+  border-radius: 999px;
+  padding: 10px 24px;
+}

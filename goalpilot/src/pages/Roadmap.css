@@ -1,0 +1,369 @@
+/* Career Roadmap Screen 10 Styling */
+
+.roadmap-main {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.roadmap-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.roadmap-title-box {
+  max-width: 680px;
+}
+
+.roadmap-main-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.title-emphasis {
+  color: var(--primary, #9D4300);
+}
+
+.roadmap-subtext {
+  font-size: 0.95rem;
+  color: var(--text-muted, #6B7280);
+  margin-top: 6px;
+  line-height: 1.5;
+}
+
+/* Overall Progress Card */
+.roadmap-progress-card {
+  padding: 16px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 180px;
+}
+
+.rp-percent {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #9D4300;
+  line-height: 1;
+}
+
+.rp-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted, #6B7280);
+  letter-spacing: 0.05em;
+  margin-top: 4px;
+}
+
+.rp-status-badge {
+  background: #ECFDF5;
+  color: #047857;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-top: 6px;
+}
+
+/* Vertical Roadmap Container */
+.roadmap-vertical-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  position: relative;
+  padding-left: 56px;
+  margin-top: 10px;
+}
+
+.roadmap-timeline-line {
+  position: absolute;
+  left: 20px;
+  top: 24px;
+  bottom: 24px;
+  width: 3px;
+  background: #E5E7F0;
+  border-radius: 999px;
+}
+
+.phase-block {
+  position: relative;
+}
+
+/* Markers */
+.phase-marker {
+  position: absolute;
+  left: -56px;
+  top: 24px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 3px solid #E5E7F0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.marker-completed {
+  background: #10B981;
+  border-color: #10B981;
+  color: #FFFFFF;
+}
+
+.marker-active {
+  background: #FFFFFF;
+  border-color: #F97316;
+  box-shadow: 0 0 0 6px rgba(249, 115, 22, 0.15);
+}
+
+.active-glow-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #F97316;
+}
+
+.marker-locked {
+  background: #F8FAFC;
+  border-color: #CBD5E1;
+  color: #94A3B8;
+}
+
+/* Phase Cards */
+.phase-card {
+  padding: 28px;
+}
+
+.card-active-border {
+  border: 2px solid #F97316;
+  box-shadow: 0 10px 30px rgba(249, 115, 22, 0.08);
+}
+
+.card-locked {
+  background: #FAFAFD;
+  opacity: 0.8;
+}
+
+.phase-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.phase-number-tag {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #10B981;
+}
+
+.phase-number-tag.orange { color: #EA580C; }
+.phase-number-tag.gray { color: #94A3B8; }
+
+.active-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.current-milestone-pill {
+  background: #FFEDD5;
+  color: #9D4300;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.05em;
+}
+
+.phase-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+  margin-top: 4px;
+}
+
+.phase-title.locked-txt {
+  color: #64748B;
+}
+
+.status-pill {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.pill-completed {
+  background: #ECFDF5;
+  color: #047857;
+}
+
+.pill-in-progress {
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.phase-progress-val {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #9D4300;
+}
+
+.phase-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.phase-item {
+  display: flex;
+  gap: 16px;
+}
+
+.item-icon-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.item-icon-circle.done {
+  background: #ECFDF5;
+  color: #10B981;
+}
+
+.item-icon-circle.active {
+  background: #FFEDD5;
+  color: #EA580C;
+}
+
+.item-icon-circle.pending {
+  border: 2px solid #CBD5E1;
+}
+
+.item-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+}
+
+.item-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted, #6B7280);
+  margin-top: 4px;
+  line-height: 1.45;
+}
+
+.active-task-box {
+  background: #FFF7ED;
+  border: 1px solid #FFEDD5;
+  border-radius: var(--radius-md, 12px);
+  padding: 16px 20px;
+}
+
+.active-task-content {
+  flex: 1;
+}
+
+.task-header-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-action-btns {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn-sm {
+  padding: 8px 16px;
+  font-size: 0.82rem;
+  border-radius: 8px;
+}
+
+.locked-pill-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #F1F5F9;
+  color: #64748B;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.lock-ic {
+  font-size: 16px;
+}
+
+.locked-phase-desc {
+  font-size: 0.9rem;
+  color: #94A3B8;
+  line-height: 1.5;
+}
+
+.phase-status-tag.status-not-started {
+  background: #F1F5F9;
+  color: #64748B;
+  border: 1px solid #E2E8F0;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.phase-status-tag.status-in-progress {
+  background: #FFF7ED;
+  color: #C2410C;
+  border: 1px solid #FFEDD5;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.phase-status-tag.status-completed {
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.btn-gp-mark-complete:hover {
+  background: #C2410C !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35) !important;
+}
+
+.btn-gp-mark-complete:active {
+  transform: translateY(0);
+}
+
+.btn-gp-completed {
+  opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+  .roadmap-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

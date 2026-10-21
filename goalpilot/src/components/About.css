@@ -1,0 +1,190 @@
+/* About & Team Section Styling */
+
+.about-section {
+  padding: 80px 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.about-container {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.about-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.problem-statement-card {
+  border-left: 4px solid var(--primary, #9D4300);
+  background: #FFFFFF;
+  border-radius: var(--radius-lg, 18px);
+  padding: 32px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
+  border-top: 1px solid var(--border-light, #E5E7F0);
+  border-right: 1px solid var(--border-light, #E5E7F0);
+  border-bottom: 1px solid var(--border-light, #E5E7F0);
+}
+
+.problem-header h3 {
+  font-size: 1.4rem;
+  color: var(--primary, #9D4300);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.problem-body {
+  font-size: 0.98rem;
+  color: var(--text-main, #141B2B);
+  line-height: 1.7;
+}
+
+.sub-section-title {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  color: var(--text-main, #141B2B);
+  font-weight: 800;
+}
+
+.globe-icon {
+  color: #EA580C;
+  margin-right: 8px;
+}
+
+/* Objectives Grid */
+.objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.obj-card {
+  position: relative;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: var(--radius-md, 14px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.obj-id {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #9D4300;
+  margin-bottom: 8px;
+}
+
+.obj-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+  margin-bottom: 8px;
+}
+
+.obj-text {
+  font-size: 0.88rem;
+  color: var(--text-muted, #6B7280);
+  line-height: 1.5;
+}
+
+/* Team Container */
+.team-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border-light, #E5E7F0);
+}
+
+.team-header h3 {
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-main, #141B2B);
+  font-weight: 800;
+}
+
+.guide-tag {
+  font-size: 0.85rem;
+  color: #9D4300;
+  background: #FFF7ED;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid #FFEDD5;
+  font-weight: 600;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.team-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: var(--radius-md, 14px);
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.member-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #FFEDD5;
+  color: #9D4300;
+  font-weight: 800;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.member-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.member-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+}
+
+.member-roll {
+  font-size: 0.78rem;
+  color: #9D4300;
+  font-weight: 600;
+}
+
+.member-role {
+  font-size: 0.75rem;
+  color: var(--text-muted, #6B7280);
+  margin-top: 2px;
+}
+
+@media (max-width: 1024px) {
+  .objectives-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .objectives-grid, .team-grid {
+    grid-template-columns: 1fr;
+  }
+}

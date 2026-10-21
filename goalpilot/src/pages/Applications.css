@@ -1,0 +1,103 @@
+/* Applications Screen Styling */
+
+.apps-main {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.apps-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.apps-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+}
+
+.apps-sub {
+  font-size: 0.92rem;
+  color: var(--text-muted, #6B7280);
+}
+
+.apps-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.apps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.app-item-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: #F8F8FD;
+  border-radius: var(--radius-md, 12px);
+  border: 1px solid var(--border-light, #E5E7F0);
+}
+
+.app-company-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #FFEDD5;
+  color: #9D4300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.app-details {
+  flex: 1;
+}
+
+.app-pos-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+}
+
+.app-company-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted, #6B7280);
+  margin-top: 2px;
+}
+
+.app-date {
+  font-size: 0.82rem;
+  color: #64748B;
+  font-weight: 600;
+}
+
+.app-status-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.badge-interview {
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.badge-review {
+  background: #F1F5F9;
+  color: #475569;
+}
+
+.badge-offer {
+  background: #ECFDF5;
+  color: #047857;
+}

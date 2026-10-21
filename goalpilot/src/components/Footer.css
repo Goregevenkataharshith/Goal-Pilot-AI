@@ -1,0 +1,65 @@
+/* Footer Screen 5 Styling */
+
+.gp-landing-footer {
+  width: 100%;
+  background: var(--bg-page, #F8F8FD);
+  border-top: 1px solid var(--border-light, #E5E7F0);
+  padding: 24px 32px;
+}
+
+.gp-footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gp-footer-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.gp-footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 800;
+  color: var(--primary, #9D4300);
+}
+
+.footer-spark {
+  font-size: 18px;
+}
+
+.gp-footer-copy {
+  font-size: 0.85rem;
+  color: var(--text-muted, #6B7280);
+}
+
+.gp-footer-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-link {
+  font-size: 0.85rem;
+  color: var(--text-muted, #6B7280);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+.footer-link:hover {
+  color: var(--text-main, #141B2B);
+}
+
+@media (max-width: 768px) {
+  .gp-footer-container {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+}

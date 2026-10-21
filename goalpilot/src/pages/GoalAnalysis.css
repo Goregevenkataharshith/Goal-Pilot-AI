@@ -1,0 +1,299 @@
+/* AI Goal Analysis Screen Styling */
+
+.ga-main {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.ga-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.ga-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--primary, #9D4300);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.kicker-icon {
+  font-size: 16px;
+  color: var(--primary, #9D4300);
+}
+
+.ga-main-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.ga-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Grids */
+.ga-grid-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.ga-grid-bottom {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+}
+
+.ga-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.ga-card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+}
+
+.ga-trend-icon {
+  color: var(--primary, #9D4300);
+  font-size: 22px;
+}
+
+.ga-card-description {
+  font-size: 0.88rem;
+  color: var(--text-muted, #6B7280);
+  margin-bottom: 24px;
+  line-height: 1.45;
+}
+
+/* Success Probability Card */
+.ga-card-success {
+  display: flex;
+  flex-direction: column;
+}
+
+.ga-success-body {
+  display: flex;
+  align-items: flex-end;
+  gap: 24px;
+  margin-top: auto;
+}
+
+.ga-score-display {
+  display: flex;
+  align-items: baseline;
+}
+
+.ga-big-score {
+  font-size: 4.5rem;
+  font-weight: 900;
+  color: var(--primary, #9D4300);
+  line-height: 1;
+}
+
+.ga-percent-symbol {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--primary, #9D4300);
+  margin-left: 2px;
+}
+
+.ga-progress-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.ga-progress-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.ga-progress-title {
+  color: var(--text-muted, #6B7280);
+}
+
+.ga-progress-status {
+  color: var(--text-main, #141B2B);
+}
+
+.ga-progress-track {
+  height: 12px;
+  background: #E2E8F0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.ga-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #9D4300 0%, #D97706 100%);
+  border-radius: 999px;
+}
+
+/* Timeline Card */
+.ga-card-timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.ga-timeline-box {
+  background: var(--bg-page, #F8F8FD);
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: var(--radius-md, 12px);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+}
+
+.ga-timeline-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+  line-height: 1;
+}
+
+.ga-timeline-unit {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted, #6B7280);
+  margin-top: 6px;
+}
+
+/* Market Demand Card */
+.ga-market-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.ga-market-item-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.ga-market-label {
+  color: var(--text-main, #141B2B);
+}
+
+.ga-market-val.orange { color: #EA580C; }
+.ga-market-val.brown { color: #9D4300; }
+.ga-market-val.gray { color: #6B7280; }
+
+.ga-market-bar-track {
+  height: 8px;
+  background: #E2E8F0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.ga-market-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.ga-market-bar-fill.fill-orange { background: #EA580C; }
+.ga-market-bar-fill.fill-brown { background: #9D4300; }
+.ga-market-bar-fill.fill-gray { background: #94A3B8; }
+
+/* Skill Gap Analysis Card */
+.ga-skills-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.ga-critical-badge {
+  background: #FFF1F2;
+  color: #E11D48;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.ga-skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.ga-skill-box {
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: var(--radius-md, 12px);
+  padding: 16px;
+  background: #FFFFFF;
+}
+
+.ga-skill-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+  margin-bottom: 6px;
+}
+
+.ga-warn-icon {
+  font-size: 16px;
+  color: #EA580C;
+}
+
+.ga-skill-text {
+  font-size: 0.8rem;
+  color: var(--text-muted, #6B7280);
+  line-height: 1.4;
+}
+
+.ga-skill-link-box {
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: var(--radius-md, 12px);
+  padding: 16px;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--primary, #9D4300);
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: all 0.2s ease;
+}
+
+.ga-skill-link-box:hover {
+  background: #FFF7ED;
+  border-color: #FFEDD5;
+}
+
+@media (max-width: 1024px) {
+  .ga-grid-top, .ga-grid-bottom {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,275 @@
+/* Today's Focus / Tasks Screen Styling */
+
+.tasks-main {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.tasks-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tasks-subhead {
+  font-size: 0.88rem;
+  color: var(--text-muted, #6B7280);
+  font-weight: 500;
+}
+
+.tasks-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+}
+
+.tasks-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+/* Left Column */
+.tasks-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.task-add-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: #FFFFFF;
+}
+
+.add-icon {
+  color: #9CA3AF;
+  font-size: 22px;
+}
+
+.task-add-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 0.95rem;
+  font-family: inherit;
+  color: var(--text-main, #141B2B);
+  background: transparent;
+}
+
+.task-add-btn {
+  background: transparent;
+  border: none;
+  color: var(--primary, #9D4300);
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.task-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-section-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--primary, #9D4300);
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-card-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  background: #FFFFFF;
+  border-radius: var(--radius-md, 12px);
+  transition: all 0.2s ease;
+}
+
+.task-card-item.completed {
+  opacity: 0.6;
+}
+
+.drag-handle {
+  color: #CBD5E1;
+  font-size: 20px;
+  cursor: grab;
+}
+
+.task-checkbox {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #CBD5E1;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.task-checkbox.checked {
+  background: #F97316;
+  border-color: #F97316;
+}
+
+.check-mark {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.task-info-block {
+  flex: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.task-title-text {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-main, #141B2B);
+}
+
+.task-card-item.completed .task-title-text {
+  text-decoration: line-through;
+  color: #94A3B8;
+}
+
+.task-due-text {
+  font-size: 0.78rem;
+  color: var(--text-muted, #6B7280);
+}
+
+.task-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.badge-work {
+  background: #EEF2FF;
+  color: #4F46E5;
+}
+
+.badge-critical {
+  background: #FFF1F2;
+  color: #E11D48;
+}
+
+/* Schedule Card Right Column */
+.schedule-card {
+  padding: 24px;
+}
+
+.schedule-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+  margin-bottom: 24px;
+}
+
+.schedule-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sched-item {
+  display: flex;
+  gap: 16px;
+}
+
+.sched-node-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sched-node {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #EA580C;
+  background: #FFFFFF;
+  margin-top: 4px;
+}
+
+.sched-node.node-active {
+  background: #EA580C;
+  box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.2);
+}
+
+.sched-node.node-gray {
+  border-color: #CBD5E1;
+}
+
+.sched-line {
+  width: 2px;
+  flex: 1;
+  background: #E2E8F0;
+  margin-top: 6px;
+  min-height: 40px;
+}
+
+.sched-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sched-time {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #EA580C;
+}
+
+.sched-time.time-active {
+  color: #EA580C;
+}
+
+.sched-box {
+  padding: 14px 16px;
+  border-radius: var(--radius-md, 12px);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.box-blue {
+  background: #EEF2FF;
+  color: #3730A3;
+}
+
+.box-orange {
+  background: #FFEDD5;
+  color: #9D4300;
+  border: 1px solid #FED7AA;
+}
+
+.box-gray {
+  background: #F8FAFC;
+  color: #64748B;
+  border: 1px solid #E2E8F0;
+}
+
+@media (max-width: 900px) {
+  .tasks-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,232 @@
+/* Career Path Selection Screen 9 & 40+ Goals Styling */
+
+.career-selection-page {
+  min-height: 100vh;
+  background: var(--bg-page, #F8F8FD);
+  display: flex;
+  flex-direction: column;
+}
+
+.career-selection-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  flex: 1;
+}
+
+.career-selection-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cs-heading {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+}
+
+.cs-subheading {
+  font-size: 1rem;
+  color: var(--text-muted, #6B7280);
+  max-width: 620px;
+}
+
+/* Search Bar & Category Controls */
+.cs-controls-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  margin-top: 12px;
+}
+
+.cs-search-box {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: 999px;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 580px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.02);
+}
+
+.cs-search-ic {
+  color: #94A3B8;
+  font-size: 20px;
+}
+
+.cs-search-input {
+  border: none;
+  outline: none;
+  font-size: 0.92rem;
+  font-family: inherit;
+  width: 100%;
+  background: transparent;
+  color: var(--text-main, #141B2B);
+}
+
+.cs-categories-pills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  max-width: 900px;
+}
+
+.cs-cat-pill {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-light, #E5E7F0);
+  background: #FFFFFF;
+  color: #4B5563;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.cs-cat-pill:hover {
+  background: #F1F5F9;
+  color: var(--text-main, #141B2B);
+}
+
+.cs-cat-pill.active {
+  background: var(--primary, #9D4300);
+  color: #FFFFFF;
+  border-color: var(--primary, #9D4300);
+  box-shadow: 0 2px 8px rgba(157, 67, 0, 0.2);
+}
+
+/* Cards Grid */
+.cs-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.cs-career-card {
+  background: #FFFFFF;
+  border: 2px solid var(--border-light, #E5E7F0);
+  border-radius: var(--radius-lg, 18px);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.cs-career-card:hover {
+  border-color: #CBD5E1;
+  transform: translateY(-2px);
+}
+
+.cs-career-card.selected {
+  border-color: #F97316;
+  background: #FFFFFF;
+  box-shadow: 0 8px 24px rgba(249, 115, 22, 0.12);
+}
+
+.cs-check-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #F97316;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cs-check-badge span {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.cs-card-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.cs-card-icon-box {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #FFF7ED;
+  color: #9D4300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cs-card-cat-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #64748B;
+  background: #F1F5F9;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.cs-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+  margin-bottom: 6px;
+}
+
+.cs-card-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted, #6B7280);
+  line-height: 1.5;
+}
+
+.cs-custom-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-family: inherit;
+  outline: none;
+  margin-top: 8px;
+}
+
+/* Bottom Bar */
+.cs-bottom-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light, #E5E7F0);
+  margin-top: auto;
+}
+
+.cs-continue-btn {
+  padding: 12px 28px;
+  border-radius: 999px;
+}
+
+@media (max-width: 900px) {
+  .cs-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}

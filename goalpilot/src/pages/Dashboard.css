@@ -1,0 +1,380 @@
+/* Main Dashboard Screen 4 Styling */
+
+.dash-main {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.dash-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.dash-welcome-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--text-main, #141B2B);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.dash-welcome-sub {
+  font-size: 0.95rem;
+  color: var(--text-muted, #6B7280);
+  margin-top: 4px;
+}
+
+.dash-streak-pill {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light, #E5E7F0);
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #9D4300;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+/* 2-Column Main Layout */
+.dash-grid-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.dash-left-area {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.dash-right-area {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Rows in Left Area */
+.dash-row-top, .dash-row-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.dash-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.dash-card-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+}
+
+.dash-icon-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dash-icon-circle.peach {
+  background: #FFEDD5;
+  color: #9D4300;
+}
+
+.icon-flag {
+  font-size: 18px;
+}
+
+.icon-trend {
+  color: #9D4300;
+  font-size: 20px;
+}
+
+/* Primary Goal Card */
+.dash-card-goal {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dash-goal-heading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+  margin-bottom: 4px;
+}
+
+.dash-goal-target {
+  font-size: 0.8rem;
+  color: var(--text-muted, #6B7280);
+}
+
+.dash-goal-progress-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.dash-prog-lbl {
+  color: var(--text-muted, #6B7280);
+}
+
+.dash-prog-val {
+  color: #9D4300;
+  font-size: 0.95rem;
+  font-weight: 800;
+}
+
+/* Weekly Momentum Card */
+.dash-card-momentum {
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-chart-container {
+  width: 100%;
+  height: 90px;
+  margin-top: 10px;
+}
+
+.momentum-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* Today's Focus Card */
+.dash-plus-btn {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  color: #9D4300;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dash-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+
+.dash-check-input {
+  width: 16px;
+  height: 16px;
+  accent-color: #EA580C;
+  cursor: pointer;
+}
+
+.dash-check-text {
+  color: var(--text-main, #141B2B);
+  font-weight: 500;
+}
+
+.dash-check-text.done {
+  text-decoration: line-through;
+  color: #94A3B8;
+}
+
+/* Timeline Card */
+.dash-timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  padding-left: 12px;
+}
+
+.dash-timeline-list::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: #E2E8F0;
+}
+
+.dash-timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  position: relative;
+}
+
+.dash-tl-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-top: 6px;
+  position: absolute;
+  left: -11px;
+}
+
+.dot-orange { background: #EA580C; }
+.dot-gray { background: #CBD5E1; }
+
+.dash-tl-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-tl-date {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.dash-tl-date.orange-txt { color: #EA580C; }
+.dash-tl-date.gray-txt { color: #64748B; }
+
+.dash-tl-desc {
+  font-size: 0.85rem;
+  color: var(--text-main, #141B2B);
+  font-weight: 500;
+}
+
+/* AI Insights Card */
+.dash-card-insights {
+  border-top: 3px solid #EA580C;
+}
+
+.dash-insights-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+}
+
+.spark-icon {
+  color: #EA580C;
+  font-size: 18px;
+}
+
+.dash-insights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dash-insight-item {
+  background: #F8F8FD;
+  border-radius: var(--radius-md, 12px);
+  padding: 12px 14px;
+}
+
+.dash-insight-heading {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+  margin-bottom: 4px;
+}
+
+.dash-insight-body {
+  font-size: 0.8rem;
+  color: var(--text-muted, #6B7280);
+  line-height: 1.4;
+}
+
+/* Recent Badges */
+.dash-badges-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.dash-badge-box {
+  background: #F8F8FD;
+  border: 1px solid #E5E7F0;
+  border-radius: 12px;
+  padding: 14px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+}
+
+.dash-badge-box.muted {
+  opacity: 0.5;
+}
+
+.badge-ic { font-size: 22px; }
+.badge-ic.yellow { color: #EAB308; }
+.badge-ic.orange { color: #EA580C; }
+.badge-ic.gray { color: #94A3B8; }
+
+.dash-badge-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-main, #141B2B);
+}
+
+/* Steve Jobs Quote Card */
+.dash-quote-card {
+  background: #141B2B;
+  color: #FFFFFF;
+  border-radius: var(--radius-lg, 18px);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 130px;
+  position: relative;
+  overflow: hidden;
+}
+
+.dash-quote-card::after {
+  content: "”";
+  position: absolute;
+  right: 12px;
+  top: -10px;
+  font-size: 8rem;
+  color: rgba(255, 255, 255, 0.06);
+  font-family: Georgia, serif;
+  pointer-events: none;
+}
+
+.dash-quote-text {
+  font-size: 0.9rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: #E2E8F0;
+  z-index: 1;
+}
+
+.dash-quote-author {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #94A3B8;
+  margin-top: 12px;
+  z-index: 1;
+}
+
+@media (max-width: 1024px) {
+  .dash-grid-layout {
+    grid-template-columns: 1fr;
+  }
+}

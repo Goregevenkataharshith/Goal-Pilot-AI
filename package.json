@@ -1,0 +1,11 @@
+{
+  "name": "goalpilot-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix goalpilot run dev",
+    "start": "npm --prefix goalpilot run dev",
+    "build": "npm --prefix goalpilot run build",
+    "server": "npm --prefix goalpilot run server"
+  }
+}
